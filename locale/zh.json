@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Ollama 管理",
+    "description": "启停本机 Ollama 服务，查看已加载到内存的模型，并设置「最后一次请求后保持多久才从内存卸载」（含永久驻留）。同时提供 ollama_admin 工具给 Agent 调用。",
+    "detail": "docs/DETAIL.md"
+  }
+}

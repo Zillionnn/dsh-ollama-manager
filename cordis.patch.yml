@@ -1,0 +1,15 @@
+# Bundle layer of dsh-ollama-manager.
+#
+# One host row is inserted. Configuration lives in the exported defaults of
+# index.js; a profile may override any subset through its own cordis.patch.yml:
+#
+#   - id: ollama-manager
+#     config:
+#       baseUrl: http://127.0.0.1:11434
+#       keepAlive: 30m
+#
+# A patch replaces the row's whole `config`, so unspecified fields fall back to
+# the plugin defaults.
+- insert:
+    - id: ollama-manager
+      name: dsh-ollama-manager

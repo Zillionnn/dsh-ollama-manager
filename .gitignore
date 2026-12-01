@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Packed artifacts
+*.tgz
+
+# Logs
+*.log
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+
+# Local scratch files
+.tmp*

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Ollama manager",
+    "description": "Start, stop, and restart the local Ollama server, see which models are loaded in memory, and set how long they stay resident after the last request (including forever). Also adds an ollama_admin agent tool.",
+    "detail": "docs/DETAIL.md"
+  }
+}
